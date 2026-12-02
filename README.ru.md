@@ -1,6 +1,6 @@
 # Классическое машинное обучение: полный курс
 
-[![CI](https://github.com/Hisoka742/Article-Introduction-to-Machine-Learning/actions/workflows/ci.yml/badge.svg)](https://github.com/Hisoka742/Article-Introduction-to-Machine-Learning/actions/workflows/ci.yml)
+[![CI](https://github.com/Hisoka742/classic-ml-course/actions/workflows/ci.yml/badge.svg)](https://github.com/Hisoka742/classic-ml-course/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Lessons](https://img.shields.io/badge/уроков-14-orange)
@@ -42,8 +42,8 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/Hisoka742/Article-Introduction-to-Machine-Learning.git
-cd Article-Introduction-to-Machine-Learning
+git clone https://github.com/Hisoka742/classic-ml-course.git
+cd classic-ml-course
 pip install -e ".[dev]"
 
 pytest                                  # 20 тестов против scikit-learn

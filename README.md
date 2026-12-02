@@ -1,6 +1,6 @@
 # Classic Machine Learning: A Complete Course
 
-[![CI](https://github.com/Hisoka742/Article-Introduction-to-Machine-Learning/actions/workflows/ci.yml/badge.svg)](https://github.com/Hisoka742/Article-Introduction-to-Machine-Learning/actions/workflows/ci.yml)
+[![CI](https://github.com/Hisoka742/classic-ml-course/actions/workflows/ci.yml/badge.svg)](https://github.com/Hisoka742/classic-ml-course/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Lessons](https://img.shields.io/badge/lessons-14-orange)
@@ -43,8 +43,8 @@ Each lesson follows the same structure: goals → intuition → math → from sc
 ## Quick start
 
 ```bash
-git clone https://github.com/Hisoka742/Article-Introduction-to-Machine-Learning.git
-cd Article-Introduction-to-Machine-Learning
+git clone https://github.com/Hisoka742/classic-ml-course.git
+cd classic-ml-course
 pip install -e ".[dev]"
 
 pytest                                  # 20 tests against scikit-learn
